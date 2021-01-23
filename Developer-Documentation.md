@@ -63,5 +63,4 @@ scripts can declare object and class, but internal can not directly access the s
 * coreXXXX(coreMindustry) for the corresponding platform implementation, for the sub-script through the corresponding platform interface, and the platform-related modules should inherit from this (or main)   
 * main module, all platform main modules should inherit directly from coreXXXX and not add any additional interfaces, no module content scripts should be placed under this module by default
 
-*** Translated with www.DeepL.com/Translator (free version) ***
 
